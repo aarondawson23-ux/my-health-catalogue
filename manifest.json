@@ -1,0 +1,16 @@
+{
+  "catalogue_id": "ireland",
+  "catalogue_version": "1.1",
+  "contents_license": "DbCL-1.0",
+  "database_license": "ODbL-1.0",
+  "file_name": "ireland_v1.1.sqlite",
+  "file_size": 22626304,
+  "generated_utc": "2026-11-26T21:51:27.830367+00:00",
+  "manifest_version": 1,
+  "minimum_app_version": "0.3.3",
+  "product_count": 75697,
+  "release_sequence": 1,
+  "schema_version": 2,
+  "sha256": "e42de3a2c5fabfcce406ec650f5ec7fe56b619175b34f62706a7667223e90e2a",
+  "source": "Open Food Facts"
+}
